@@ -1,0 +1,6 @@
+{
+  "name": "MediGuard – Smart Prescription Analyzer & Generic Medicine Finder",
+  "description": "Prescription Content, Interaction & Generic Savings Analyzer for Indian healthcare with Jan Aushadhi pricing in INR.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
